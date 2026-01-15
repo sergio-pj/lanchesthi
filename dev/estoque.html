@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Estoque — Lanchonete</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./logo.svg" alt="logo" />
+      <h1>Minha Lanchonete</h1>
+    </div>
+    <nav class="nav">
+      <a href="caixa.html">Caixa</a>
+      <a href="historico.html">Histórico</a>
+      <a class="active" href="estoque.html">Estoque</a>
+      <a href="fluxo.html">Fluxo</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="kpi">
+        <div class="label">Produtos</div>
+        <div class="value big-number">128</div>
+      </div>
+      <div style="height:12px"></div>
+      <a class="btn" href="#">Adicionar produto</a>
+    </aside>
+
+    <main>
+      <div class="card">
+        <h2>Estoque</h2>
+        <table class="table">
+          <thead>
+            <tr><th>Produto</th><th>SKU</th><th>Quantidade</th><th>Nota</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Coxinha</td><td>COX-001</td><td>24</td><td class="muted">OK</td></tr>
+            <tr><td>Refrigerante 350ml</td><td>REF-350</td><td>6</td><td class="muted">Repor</td></tr>
+            <tr><td>Pão de Queijo</td><td>PQ-002</td><td>12</td><td class="muted">OK</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

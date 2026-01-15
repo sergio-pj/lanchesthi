@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lanchonete - Painel</title>
+    <style>
+      body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;line-height:1.4;margin:32px;background:#f6f8fa}
+      .card{background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.06);max-width:820px;margin:0 auto}
+      h1{margin:0 0 8px}
+      ul{padding-left:18px}
+      a.button{display:inline-block;margin:6px 8px 6px 0;padding:8px 12px;background:#0b74ff;color:#fff;border-radius:6px;text-decoration:none}
+      small{color:#666}
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Lanchonete — Painel do projeto</h1>
+      <p>Escolha uma opção para testar localmente:</p>
+      <ul>
+        <li><a class="button" href="frontend/README.md">Instruções do Frontend</a> <small>Como rodar com Node/npm (se instalar).</small></li>
+        <li><a class="button" href="backend/README.md">Instruções do Backend</a> <small>Como criar venv, instalar dependências e rodar o servidor (Python).</small></li>
+        <li style="margin-top:12px"><strong>Demos rápidas (sem instalar):</strong></li>
+        <li><a class="button" href="dev/caixa.html">Abrir Caixa (estático)</a> <small>Teste PDV</small></li>
+        <li><a class="button" href="dev/preview.html">Abrir Preview (React CDN)</a> <small>Preview com React via CDN</small></li>
+        <li><a class="button" href="dev/historico.html">Histórico</a> <small>Listagem de vendas</small></li>
+        <li><a class="button" href="dev/estoque.html">Estoque</a> <small>Gerenciar quantidades</small></li>
+        <li><a class="button" href="dev/fluxo.html">Fluxo</a> <small>Visão de horários</small></li>
+      </ul>
+      <p>Observação: o SPA React completo está em <strong>frontend/</strong> e requer Node/npm para rodar. Use as demos em <strong>dev/</strong> enquanto não instala.</p>
+    </main>
+  </body>
+</html>

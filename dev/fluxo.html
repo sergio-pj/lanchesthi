@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fluxo — Lanchonete</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./logo.svg" alt="logo" />
+      <h1>Minha Lanchonete</h1>
+    </div>
+    <nav class="nav">
+      <a href="caixa.html">Caixa</a>
+      <a href="historico.html">Histórico</a>
+      <a href="estoque.html">Estoque</a>
+      <a class="active" href="fluxo.html">Fluxo</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="kpi">
+        <div class="label">Clientes (hoje)</div>
+        <div class="value big-number">86</div>
+      </div>
+      <div style="height:12px"></div>
+      <div class="muted small">Registre observações e horários de pico.</div>
+    </aside>
+
+    <main>
+      <div class="card">
+        <h2>Fluxo de Clientes</h2>
+        <div style="margin:12px 0">
+          <table class="table">
+            <thead><tr><th>Horário</th><th>Entradas</th><th>Observações</th></tr></thead>
+            <tbody>
+              <tr><td>08:00 - 09:00</td><td>12</td><td>Manhã calma</td></tr>
+              <tr><td>11:30 - 13:30</td><td>34</td><td>Almoço - pico</td></tr>
+              <tr><td>17:00 - 19:00</td><td>28</td><td>Jantar</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
